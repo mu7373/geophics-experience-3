@@ -1,0 +1,978 @@
+{
+  "generatedAt": "2026-12-07T05:30:38.911Z",
+  "runsPerAlgorithm": 30,
+  "budget": 6000,
+  "scene": {
+    "start": [
+      0,
+      -0.35,
+      0.55,
+      0,
+      0.35,
+      0
+    ],
+    "goal": [
+      1.4,
+      0.4,
+      -0.5,
+      0.6,
+      -0.4,
+      1
+    ],
+    "obstacles": [
+      {
+        "id": "blk_a",
+        "min": [
+          -3.224,
+          13.976,
+          -3.207
+        ],
+        "max": [
+          -2.324,
+          14.876,
+          -2.307
+        ]
+      },
+      {
+        "id": "blk_b",
+        "min": [
+          -5.278,
+          12.212,
+          -4.559
+        ],
+        "max": [
+          -4.378,
+          13.112,
+          -3.659
+        ]
+      },
+      {
+        "id": "blk_c",
+        "min": [
+          -7.34,
+          9.914,
+          -4.441
+        ],
+        "max": [
+          -6.44,
+          10.814,
+          -3.541
+        ]
+      }
+    ]
+  },
+  "algorithms": {
+    "astar": {
+      "algorithm": "astar",
+      "runs": [
+        {
+          "seed": 1000,
+          "ok": true,
+          "planningTimeMs": 142.1,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1001,
+          "ok": true,
+          "planningTimeMs": 115.6,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1002,
+          "ok": true,
+          "planningTimeMs": 108,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1003,
+          "ok": true,
+          "planningTimeMs": 102.2,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1004,
+          "ok": true,
+          "planningTimeMs": 101.5,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1005,
+          "ok": true,
+          "planningTimeMs": 100.6,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1006,
+          "ok": true,
+          "planningTimeMs": 113.9,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1007,
+          "ok": true,
+          "planningTimeMs": 98.6,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1008,
+          "ok": true,
+          "planningTimeMs": 99.9,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1009,
+          "ok": true,
+          "planningTimeMs": 102.1,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1010,
+          "ok": true,
+          "planningTimeMs": 101.9,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1011,
+          "ok": true,
+          "planningTimeMs": 99.7,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1012,
+          "ok": true,
+          "planningTimeMs": 102.3,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1013,
+          "ok": true,
+          "planningTimeMs": 99.5,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1014,
+          "ok": true,
+          "planningTimeMs": 103.9,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1015,
+          "ok": true,
+          "planningTimeMs": 112.2,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1016,
+          "ok": true,
+          "planningTimeMs": 103.9,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1017,
+          "ok": true,
+          "planningTimeMs": 100.8,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1018,
+          "ok": true,
+          "planningTimeMs": 100.9,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1019,
+          "ok": true,
+          "planningTimeMs": 99.8,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1020,
+          "ok": true,
+          "planningTimeMs": 98.8,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1021,
+          "ok": true,
+          "planningTimeMs": 98.6,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1022,
+          "ok": true,
+          "planningTimeMs": 99,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1023,
+          "ok": true,
+          "planningTimeMs": 99,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1024,
+          "ok": true,
+          "planningTimeMs": 100.5,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1025,
+          "ok": true,
+          "planningTimeMs": 101.8,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1026,
+          "ok": true,
+          "planningTimeMs": 99,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1027,
+          "ok": true,
+          "planningTimeMs": 99.2,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1028,
+          "ok": true,
+          "planningTimeMs": 110.5,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        },
+        {
+          "seed": 1029,
+          "ok": true,
+          "planningTimeMs": 107.1,
+          "pathLength": 3.6944,
+          "nodes": 112,
+          "collisionQueries": 12238,
+          "message": "A* 在 3 维网格上找到路径"
+        }
+      ],
+      "successRate": 1,
+      "planningTimeMs": {
+        "n": 30,
+        "mean": 104.0967,
+        "std": 8.4548,
+        "min": 98.6,
+        "p50": 101.5,
+        "max": 142.1
+      },
+      "pathLength": {
+        "n": 30,
+        "mean": 3.6944,
+        "std": 0,
+        "min": 3.6944,
+        "p50": 3.6944,
+        "max": 3.6944
+      },
+      "nodes": {
+        "n": 30,
+        "mean": 112,
+        "std": 0,
+        "min": 112,
+        "p50": 112,
+        "max": 112
+      },
+      "collisionQueries": {
+        "n": 30,
+        "mean": 12238,
+        "std": 0,
+        "min": 12238,
+        "p50": 12238,
+        "max": 12238
+      }
+    },
+    "rrt": {
+      "algorithm": "rrt",
+      "runs": [
+        {
+          "seed": 1000,
+          "ok": false,
+          "planningTimeMs": 314.6,
+          "nodes": 4926,
+          "collisionQueries": 17374,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1001,
+          "ok": true,
+          "planningTimeMs": 9,
+          "pathLength": 3.9858,
+          "nodes": 237,
+          "collisionQueries": 902,
+          "message": "RRT 找到可行路径（254 次迭代）"
+        },
+        {
+          "seed": 1002,
+          "ok": true,
+          "planningTimeMs": 102.5,
+          "pathLength": 8.3346,
+          "nodes": 1915,
+          "collisionQueries": 6925,
+          "message": "RRT 找到可行路径（2293 次迭代）"
+        },
+        {
+          "seed": 1003,
+          "ok": true,
+          "planningTimeMs": 11.3,
+          "pathLength": 4.9812,
+          "nodes": 229,
+          "collisionQueries": 909,
+          "message": "RRT 找到可行路径（250 次迭代）"
+        },
+        {
+          "seed": 1004,
+          "ok": true,
+          "planningTimeMs": 24.6,
+          "pathLength": 5.5197,
+          "nodes": 591,
+          "collisionQueries": 2244,
+          "message": "RRT 找到可行路径（683 次迭代）"
+        },
+        {
+          "seed": 1005,
+          "ok": true,
+          "planningTimeMs": 38,
+          "pathLength": 5.7207,
+          "nodes": 766,
+          "collisionQueries": 2985,
+          "message": "RRT 找到可行路径（955 次迭代）"
+        },
+        {
+          "seed": 1006,
+          "ok": false,
+          "planningTimeMs": 577,
+          "nodes": 4965,
+          "collisionQueries": 17424,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1007,
+          "ok": true,
+          "planningTimeMs": 7.7,
+          "pathLength": 3.634,
+          "nodes": 184,
+          "collisionQueries": 785,
+          "message": "RRT 找到可行路径（226 次迭代）"
+        },
+        {
+          "seed": 1008,
+          "ok": true,
+          "planningTimeMs": 24.6,
+          "pathLength": 5.0995,
+          "nodes": 541,
+          "collisionQueries": 2145,
+          "message": "RRT 找到可行路径（683 次迭代）"
+        },
+        {
+          "seed": 1009,
+          "ok": true,
+          "planningTimeMs": 43.1,
+          "pathLength": 6.1118,
+          "nodes": 881,
+          "collisionQueries": 3337,
+          "message": "RRT 找到可行路径（1085 次迭代）"
+        },
+        {
+          "seed": 1010,
+          "ok": true,
+          "planningTimeMs": 12.3,
+          "pathLength": 4.0151,
+          "nodes": 306,
+          "collisionQueries": 1181,
+          "message": "RRT 找到可行路径（357 次迭代）"
+        },
+        {
+          "seed": 1011,
+          "ok": true,
+          "planningTimeMs": 25.9,
+          "pathLength": 6.1634,
+          "nodes": 594,
+          "collisionQueries": 2251,
+          "message": "RRT 找到可行路径（697 次迭代）"
+        },
+        {
+          "seed": 1012,
+          "ok": true,
+          "planningTimeMs": 7.1,
+          "pathLength": 3.6092,
+          "nodes": 174,
+          "collisionQueries": 746,
+          "message": "RRT 找到可行路径（212 次迭代）"
+        },
+        {
+          "seed": 1013,
+          "ok": true,
+          "planningTimeMs": 57.1,
+          "pathLength": 6.3144,
+          "nodes": 1094,
+          "collisionQueries": 4092,
+          "message": "RRT 找到可行路径（1344 次迭代）"
+        },
+        {
+          "seed": 1014,
+          "ok": true,
+          "planningTimeMs": 4.7,
+          "pathLength": 3.9454,
+          "nodes": 123,
+          "collisionQueries": 517,
+          "message": "RRT 找到可行路径（126 次迭代）"
+        },
+        {
+          "seed": 1015,
+          "ok": false,
+          "planningTimeMs": 338.1,
+          "nodes": 4969,
+          "collisionQueries": 17362,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1016,
+          "ok": true,
+          "planningTimeMs": 19,
+          "pathLength": 4.3881,
+          "nodes": 503,
+          "collisionQueries": 1913,
+          "message": "RRT 找到可行路径（607 次迭代）"
+        },
+        {
+          "seed": 1017,
+          "ok": true,
+          "planningTimeMs": 13.4,
+          "pathLength": 3.9375,
+          "nodes": 370,
+          "collisionQueries": 1415,
+          "message": "RRT 找到可行路径（436 次迭代）"
+        },
+        {
+          "seed": 1018,
+          "ok": true,
+          "planningTimeMs": 63.1,
+          "pathLength": 6.7804,
+          "nodes": 1480,
+          "collisionQueries": 5415,
+          "message": "RRT 找到可行路径（1793 次迭代）"
+        },
+        {
+          "seed": 1019,
+          "ok": true,
+          "planningTimeMs": 3.9,
+          "pathLength": 3.2626,
+          "nodes": 96,
+          "collisionQueries": 422,
+          "message": "RRT 找到可行路径（100 次迭代）"
+        },
+        {
+          "seed": 1020,
+          "ok": true,
+          "planningTimeMs": 59.2,
+          "pathLength": 7.1417,
+          "nodes": 1420,
+          "collisionQueries": 5226,
+          "message": "RRT 找到可行路径（1711 次迭代）"
+        },
+        {
+          "seed": 1021,
+          "ok": false,
+          "planningTimeMs": 303.3,
+          "nodes": 4929,
+          "collisionQueries": 17379,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1022,
+          "ok": true,
+          "planningTimeMs": 66.2,
+          "pathLength": 7.9091,
+          "nodes": 1601,
+          "collisionQueries": 5978,
+          "message": "RRT 找到可行路径（1972 次迭代）"
+        },
+        {
+          "seed": 1023,
+          "ok": true,
+          "planningTimeMs": 5.6,
+          "pathLength": 3.8678,
+          "nodes": 164,
+          "collisionQueries": 668,
+          "message": "RRT 找到可行路径（174 次迭代）"
+        },
+        {
+          "seed": 1024,
+          "ok": true,
+          "planningTimeMs": 5.3,
+          "pathLength": 3.9925,
+          "nodes": 154,
+          "collisionQueries": 622,
+          "message": "RRT 找到可行路径（161 次迭代）"
+        },
+        {
+          "seed": 1025,
+          "ok": false,
+          "planningTimeMs": 312.1,
+          "nodes": 4996,
+          "collisionQueries": 17385,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1026,
+          "ok": false,
+          "planningTimeMs": 310.1,
+          "nodes": 5058,
+          "collisionQueries": 17514,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1027,
+          "ok": true,
+          "planningTimeMs": 39.9,
+          "pathLength": 3.5571,
+          "nodes": 1036,
+          "collisionQueries": 3831,
+          "message": "RRT 找到可行路径（1269 次迭代）"
+        },
+        {
+          "seed": 1028,
+          "ok": true,
+          "planningTimeMs": 45.2,
+          "pathLength": 7.4816,
+          "nodes": 1132,
+          "collisionQueries": 4323,
+          "message": "RRT 找到可行路径（1412 次迭代）"
+        },
+        {
+          "seed": 1029,
+          "ok": true,
+          "planningTimeMs": 62.8,
+          "pathLength": 5.6687,
+          "nodes": 1549,
+          "collisionQueries": 5629,
+          "message": "RRT 找到可行路径（1868 次迭代）"
+        }
+      ],
+      "successRate": 0.8,
+      "planningTimeMs": {
+        "n": 24,
+        "mean": 31.3125,
+        "std": 25.7978,
+        "min": 3.9,
+        "p50": 24.6,
+        "max": 102.5
+      },
+      "pathLength": {
+        "n": 24,
+        "mean": 5.2259,
+        "std": 1.4951,
+        "min": 3.2626,
+        "p50": 5.0995,
+        "max": 8.3346
+      },
+      "nodes": {
+        "n": 24,
+        "mean": 714.1667,
+        "std": 549.1025,
+        "min": 96,
+        "p50": 591,
+        "max": 1915
+      },
+      "collisionQueries": {
+        "n": 24,
+        "mean": 2685.875,
+        "std": 1988.333,
+        "min": 422,
+        "p50": 2244,
+        "max": 6925
+      }
+    },
+    "rrtStar": {
+      "algorithm": "rrtStar",
+      "runs": [
+        {
+          "seed": 1000,
+          "ok": false,
+          "planningTimeMs": 688.3,
+          "nodes": 4926,
+          "collisionQueries": 49785,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1001,
+          "ok": true,
+          "planningTimeMs": 736,
+          "pathLength": 2.9971,
+          "nodes": 4981,
+          "collisionQueries": 48626,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.997）"
+        },
+        {
+          "seed": 1002,
+          "ok": true,
+          "planningTimeMs": 798.7,
+          "pathLength": 6.2287,
+          "nodes": 5020,
+          "collisionQueries": 49201,
+          "message": "RRT* 找到路径（6000 次迭代，代价 6.229）"
+        },
+        {
+          "seed": 1003,
+          "ok": true,
+          "planningTimeMs": 760.3,
+          "pathLength": 3.5239,
+          "nodes": 5059,
+          "collisionQueries": 49331,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.524）"
+        },
+        {
+          "seed": 1004,
+          "ok": true,
+          "planningTimeMs": 724.7,
+          "pathLength": 4.0947,
+          "nodes": 5096,
+          "collisionQueries": 49414,
+          "message": "RRT* 找到路径（6000 次迭代，代价 4.095）"
+        },
+        {
+          "seed": 1005,
+          "ok": true,
+          "planningTimeMs": 696.1,
+          "pathLength": 4.1664,
+          "nodes": 4960,
+          "collisionQueries": 48973,
+          "message": "RRT* 找到路径（6000 次迭代，代价 4.166）"
+        },
+        {
+          "seed": 1006,
+          "ok": false,
+          "planningTimeMs": 721.4,
+          "nodes": 4965,
+          "collisionQueries": 49927,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1007,
+          "ok": true,
+          "planningTimeMs": 708.4,
+          "pathLength": 2.8978,
+          "nodes": 5024,
+          "collisionQueries": 48643,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.898）"
+        },
+        {
+          "seed": 1008,
+          "ok": true,
+          "planningTimeMs": 696.1,
+          "pathLength": 3.8082,
+          "nodes": 4975,
+          "collisionQueries": 48610,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.808）"
+        },
+        {
+          "seed": 1009,
+          "ok": true,
+          "planningTimeMs": 704.1,
+          "pathLength": 4.4447,
+          "nodes": 4943,
+          "collisionQueries": 48547,
+          "message": "RRT* 找到路径（6000 次迭代，代价 4.445）"
+        },
+        {
+          "seed": 1010,
+          "ok": true,
+          "planningTimeMs": 706.1,
+          "pathLength": 3.0907,
+          "nodes": 5011,
+          "collisionQueries": 48878,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.091）"
+        },
+        {
+          "seed": 1011,
+          "ok": true,
+          "planningTimeMs": 773.1,
+          "pathLength": 4.419,
+          "nodes": 4963,
+          "collisionQueries": 48403,
+          "message": "RRT* 找到路径（6000 次迭代，代价 4.419）"
+        },
+        {
+          "seed": 1012,
+          "ok": true,
+          "planningTimeMs": 739.2,
+          "pathLength": 2.7334,
+          "nodes": 4961,
+          "collisionQueries": 48545,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.733）"
+        },
+        {
+          "seed": 1013,
+          "ok": true,
+          "planningTimeMs": 751.3,
+          "pathLength": 4.5384,
+          "nodes": 4986,
+          "collisionQueries": 49007,
+          "message": "RRT* 找到路径（6000 次迭代，代价 4.538）"
+        },
+        {
+          "seed": 1014,
+          "ok": true,
+          "planningTimeMs": 707.2,
+          "pathLength": 2.9477,
+          "nodes": 5054,
+          "collisionQueries": 48757,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.948）"
+        },
+        {
+          "seed": 1015,
+          "ok": false,
+          "planningTimeMs": 706,
+          "nodes": 4969,
+          "collisionQueries": 49953,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1016,
+          "ok": true,
+          "planningTimeMs": 703.9,
+          "pathLength": 3.438,
+          "nodes": 5025,
+          "collisionQueries": 48563,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.438）"
+        },
+        {
+          "seed": 1017,
+          "ok": true,
+          "planningTimeMs": 699.8,
+          "pathLength": 3.0948,
+          "nodes": 5002,
+          "collisionQueries": 48403,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.095）"
+        },
+        {
+          "seed": 1018,
+          "ok": true,
+          "planningTimeMs": 702.7,
+          "pathLength": 4.9671,
+          "nodes": 4989,
+          "collisionQueries": 48845,
+          "message": "RRT* 找到路径（6000 次迭代，代价 4.967）"
+        },
+        {
+          "seed": 1019,
+          "ok": true,
+          "planningTimeMs": 716.4,
+          "pathLength": 2.6295,
+          "nodes": 5064,
+          "collisionQueries": 49070,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.629）"
+        },
+        {
+          "seed": 1020,
+          "ok": true,
+          "planningTimeMs": 699.3,
+          "pathLength": 5.4421,
+          "nodes": 4999,
+          "collisionQueries": 48986,
+          "message": "RRT* 找到路径（6000 次迭代，代价 5.442）"
+        },
+        {
+          "seed": 1021,
+          "ok": false,
+          "planningTimeMs": 698.7,
+          "nodes": 4929,
+          "collisionQueries": 49300,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1022,
+          "ok": true,
+          "planningTimeMs": 684.7,
+          "pathLength": 5.8567,
+          "nodes": 4910,
+          "collisionQueries": 48440,
+          "message": "RRT* 找到路径（6000 次迭代，代价 5.857）"
+        },
+        {
+          "seed": 1023,
+          "ok": true,
+          "planningTimeMs": 714.4,
+          "pathLength": 2.9233,
+          "nodes": 5121,
+          "collisionQueries": 49610,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.923）"
+        },
+        {
+          "seed": 1024,
+          "ok": true,
+          "planningTimeMs": 718.9,
+          "pathLength": 2.8904,
+          "nodes": 5067,
+          "collisionQueries": 49120,
+          "message": "RRT* 找到路径（6000 次迭代，代价 2.890）"
+        },
+        {
+          "seed": 1025,
+          "ok": false,
+          "planningTimeMs": 718.5,
+          "nodes": 4996,
+          "collisionQueries": 49796,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1026,
+          "ok": false,
+          "planningTimeMs": 719,
+          "nodes": 5058,
+          "collisionQueries": 50526,
+          "message": "达到迭代/时间预算仍未连到目标"
+        },
+        {
+          "seed": 1027,
+          "ok": true,
+          "planningTimeMs": 698.2,
+          "pathLength": 3.0034,
+          "nodes": 4969,
+          "collisionQueries": 48508,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.003）"
+        },
+        {
+          "seed": 1028,
+          "ok": true,
+          "planningTimeMs": 700.9,
+          "pathLength": 5.3178,
+          "nodes": 4993,
+          "collisionQueries": 49024,
+          "message": "RRT* 找到路径（6000 次迭代，代价 5.318）"
+        },
+        {
+          "seed": 1029,
+          "ok": true,
+          "planningTimeMs": 702.9,
+          "pathLength": 3.8821,
+          "nodes": 4963,
+          "collisionQueries": 49296,
+          "message": "RRT* 找到路径（6000 次迭代，代价 3.882）"
+        }
+      ],
+      "successRate": 0.8,
+      "planningTimeMs": {
+        "n": 24,
+        "mean": 718.475,
+        "std": 27.3206,
+        "min": 684.7,
+        "p50": 707.2,
+        "max": 798.7
+      },
+      "pathLength": {
+        "n": 24,
+        "mean": 3.889,
+        "std": 1.0409,
+        "min": 2.6295,
+        "p50": 3.8082,
+        "max": 6.2287
+      },
+      "nodes": {
+        "n": 24,
+        "mean": 5005.625,
+        "std": 49.7191,
+        "min": 4910,
+        "p50": 4999,
+        "max": 5121
+      },
+      "collisionQueries": {
+        "n": 24,
+        "mean": 48866.6667,
+        "std": 339.3821,
+        "min": 48403,
+        "p50": 48878,
+        "max": 49610
+      }
+    }
+  }
+}

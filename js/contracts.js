@@ -1,13 +1,17 @@
 /** 实验三三层网关的接口契约；正式实现由对应模块负责人补齐。 */
+import { createPlannerApi } from './planner.js';
+
 export const gatewayApi = {
   submitTask: async () => ({ ok: false, state: 'ERROR', message: '网关尚未接入' }),
   cancelTask: () => {},
 };
 
-export const plannerApi = {
-  plan: async () => ({ ok: false, path: [], actions: [], metrics: {}, message: '规划器尚未接入' }),
-  validatePath: async () => ({ ok: false, message: '路径验证尚未接入' }),
-};
+/**
+ * 规划层已经接上（成员 2）：plan / validatePath 由 js/planner.js 的 createPlannerApi 提供。
+ * 页面没把模型交给规划器时，规划器会自己去 images/robot-model.json 取一份，
+ * 所以这里不需要 app.js 额外配合；要换场景就调 plannerApi.setScene({ model, obstacles })。
+ */
+export const plannerApi = createPlannerApi();
 
 export const driverApi = {
   execute: async () => ({ ok: false, message: '实验二驱动尚未接入' }),

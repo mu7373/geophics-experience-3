@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+  <rect width="760" height="330" rx="18" fill="#0b1220"/>
+  <style>text{font-family:'Segoe UI','Microsoft YaHei',sans-serif;fill:#dcecff}.muted{fill:#8fa4bf;font-size:14px}.value{font-weight:700;font-size:16px}</style>
+  <text x="32" y="42" font-size="22" font-weight="700">路径后处理对比（30 次）</text>
+  <text class="muted" x="32" y="68">RRT · DEMO_SCENE · 仅统计规划成功样本</text>
+  <text x="32" y="115">原始平均长度</text><rect x="180" y="94" width="520.0" height="28" rx="5" fill="#54b8ff"/><text class="value" x="710.0" y="115">5.182</text>
+  <text x="32" y="170">最终平均长度</text><rect x="180" y="149" width="331.1" height="28" rx="5" fill="#45d6a0"/><text class="value" x="521.1" y="170">3.300</text>
+  <text x="32" y="225">复检通过率</text><rect x="180" y="204" width="476.7" height="28" rx="5" fill="#efb84d"/><text class="value" x="666.7" y="225">91.7%</text>
+  <text class="muted" x="32" y="282">平均缩短 34.7% · 规划成功 24/30 · 平滑接受 7/22</text>
+  <text class="muted" x="32" y="308">未通过复检的轨迹不会进入执行；页面会给出失败原因或安全回退。</text>
+</svg>

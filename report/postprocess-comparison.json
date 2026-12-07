@@ -1,0 +1,326 @@
+{
+  "generatedAt": "2026-12-07T12:14:59.515Z",
+  "scenario": "DEMO_SCENE / RRT / 6000 iterations / seeds 1000+",
+  "summary": {
+    "requestedRuns": 30,
+    "planningSuccesses": 24,
+    "postprocessPasses": 22,
+    "postprocessPassRate": 0.9166666666666666,
+    "smoothingAccepted": 7,
+    "meanOriginalLength": 5.181957047916479,
+    "meanFinalLength": 3.299702451304921,
+    "meanReductionPercent": 34.67051811469085
+  },
+  "records": [
+    {
+      "seed": 1000,
+      "planningOk": false,
+      "message": "达到迭代/时间预算仍未连到目标"
+    },
+    {
+      "seed": 1001,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.9858273612670216,
+      "shortcutLength": 2.969289181944293,
+      "finalLength": 2.692509685550547,
+      "reductionPercent": 32.44791001949851,
+      "smoothingAccepted": true,
+      "finalPoints": 57,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1002,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 8.334626019651894,
+      "shortcutLength": 5.12567920242551,
+      "finalLength": 4.158852261096069,
+      "reductionPercent": 50.1015132377857,
+      "smoothingAccepted": true,
+      "finalPoints": 89,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1003,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 4.981244174637963,
+      "shortcutLength": 3.121326313614503,
+      "finalLength": 2.841842500218761,
+      "reductionPercent": 42.94914281279323,
+      "smoothingAccepted": true,
+      "finalPoints": 64,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1004,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 5.519708365091098,
+      "shortcutLength": 3.5902463347453906,
+      "finalLength": 3.5902463347453906,
+      "reductionPercent": 34.955869091715385,
+      "smoothingAccepted": false,
+      "finalPoints": 74,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 56 段附近发生碰撞"
+    },
+    {
+      "seed": 1005,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 5.720731044375956,
+      "shortcutLength": 3.5052851299686165,
+      "finalLength": 3.2940100319488437,
+      "reductionPercent": 42.419771067769716,
+      "smoothingAccepted": true,
+      "finalPoints": 75,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1006,
+      "planningOk": false,
+      "message": "达到迭代/时间预算仍未连到目标"
+    },
+    {
+      "seed": 1007,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.6339679960753277,
+      "shortcutLength": 2.6286426695465495,
+      "finalLength": 2.6286426695465495,
+      "reductionPercent": 27.664671995309973,
+      "smoothingAccepted": false,
+      "finalPoints": 42,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 23 段附近发生碰撞"
+    },
+    {
+      "seed": 1008,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 5.099525128196676,
+      "shortcutLength": 3.392240466800438,
+      "finalLength": 3.392240466800438,
+      "reductionPercent": 33.47928715864526,
+      "smoothingAccepted": false,
+      "finalPoints": 62,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 36 段附近发生碰撞"
+    },
+    {
+      "seed": 1009,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 6.111766478066682,
+      "shortcutLength": 4.058207810102532,
+      "finalLength": 4.058207810102532,
+      "reductionPercent": 33.60008395827561,
+      "smoothingAccepted": false,
+      "finalPoints": 66,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 28 段附近发生碰撞"
+    },
+    {
+      "seed": 1010,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 4.015102531284866,
+      "shortcutLength": 2.898608920344173,
+      "finalLength": 2.898608920344173,
+      "reductionPercent": 27.80734993044886,
+      "smoothingAccepted": false,
+      "finalPoints": 50,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 20 段附近发生碰撞"
+    },
+    {
+      "seed": 1011,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 6.163405909340485,
+      "shortcutLength": 3.99881135237721,
+      "finalLength": 3.99881135237721,
+      "reductionPercent": 35.12010386469739,
+      "smoothingAccepted": false,
+      "finalPoints": 63,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 37 段附近发生碰撞"
+    },
+    {
+      "seed": 1012,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.609246556250085,
+      "shortcutLength": 2.603213456633295,
+      "finalLength": 2.603213456633295,
+      "reductionPercent": 27.873770437618223,
+      "smoothingAccepted": false,
+      "finalPoints": 42,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 25 段附近发生碰撞"
+    },
+    {
+      "seed": 1013,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 6.3144463567657185,
+      "shortcutLength": 4.199651275256771,
+      "finalLength": 4.199651275256771,
+      "reductionPercent": 33.49137773960206,
+      "smoothingAccepted": false,
+      "finalPoints": 73,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 57 段附近发生碰撞"
+    },
+    {
+      "seed": 1014,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.945411329706338,
+      "shortcutLength": 2.7653755458537903,
+      "finalLength": 2.5785597924676096,
+      "reductionPercent": 34.6440820237738,
+      "smoothingAccepted": true,
+      "finalPoints": 58,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1015,
+      "planningOk": false,
+      "message": "达到迭代/时间预算仍未连到目标"
+    },
+    {
+      "seed": 1016,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 4.388111004414854,
+      "shortcutLength": 3.340666714988475,
+      "finalLength": 3.340666714988475,
+      "reductionPercent": 23.870049968484185,
+      "smoothingAccepted": false,
+      "finalPoints": 60,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 49 段附近发生碰撞"
+    },
+    {
+      "seed": 1017,
+      "planningOk": true,
+      "postprocessOk": false,
+      "originalLength": 3.9375306251339204,
+      "shortcutLength": 2.820173570059388,
+      "message": "捷径裁剪后复碰撞验证失败：第 27 段附近发生碰撞"
+    },
+    {
+      "seed": 1018,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 6.780422689057764,
+      "shortcutLength": 3.4195178117754343,
+      "finalLength": 3.4195178117754343,
+      "reductionPercent": 49.56777816678233,
+      "smoothingAccepted": false,
+      "finalPoints": 71,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 45 段附近发生碰撞"
+    },
+    {
+      "seed": 1019,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.262600647915595,
+      "shortcutLength": 2.554768083147184,
+      "finalLength": 2.4783785613119598,
+      "reductionPercent": 24.036717062036313,
+      "smoothingAccepted": true,
+      "finalPoints": 61,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1020,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 7.141731033499465,
+      "shortcutLength": 4.41914881191021,
+      "finalLength": 4.41914881191021,
+      "reductionPercent": 38.12216126340427,
+      "smoothingAccepted": false,
+      "finalPoints": 78,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 53 段附近发生碰撞"
+    },
+    {
+      "seed": 1021,
+      "planningOk": false,
+      "message": "达到迭代/时间预算仍未连到目标"
+    },
+    {
+      "seed": 1022,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 7.909051761273666,
+      "shortcutLength": 4.49137003681811,
+      "finalLength": 4.49137003681811,
+      "reductionPercent": 43.21228166934105,
+      "smoothingAccepted": false,
+      "finalPoints": 77,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 39 段附近发生碰撞"
+    },
+    {
+      "seed": 1023,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.867792419981995,
+      "shortcutLength": 2.642917395112171,
+      "finalLength": 2.642917395112171,
+      "reductionPercent": 31.668582278144232,
+      "smoothingAccepted": false,
+      "finalPoints": 44,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 28 段附近发生碰撞"
+    },
+    {
+      "seed": 1024,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.9924790063740048,
+      "shortcutLength": 2.61008339976584,
+      "finalLength": 2.5448271730384433,
+      "reductionPercent": 36.25947264905792,
+      "smoothingAccepted": true,
+      "finalPoints": 55,
+      "message": "捷径裁剪、B 样条平滑与复碰撞验证均通过"
+    },
+    {
+      "seed": 1025,
+      "planningOk": false,
+      "message": "达到迭代/时间预算仍未连到目标"
+    },
+    {
+      "seed": 1026,
+      "planningOk": false,
+      "message": "达到迭代/时间预算仍未连到目标"
+    },
+    {
+      "seed": 1027,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 3.5571181922460404,
+      "shortcutLength": 2.7721660037486284,
+      "finalLength": 2.7721660037486284,
+      "reductionPercent": 22.067082004991697,
+      "smoothingAccepted": false,
+      "finalPoints": 55,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 22 段附近发生碰撞"
+    },
+    {
+      "seed": 1028,
+      "planningOk": true,
+      "postprocessOk": false,
+      "originalLength": 7.4815519707321565,
+      "shortcutLength": 4.694831088652207,
+      "message": "捷径裁剪后复碰撞验证失败：第 50 段附近发生碰撞"
+    },
+    {
+      "seed": 1029,
+      "planningOk": true,
+      "postprocessOk": true,
+      "originalLength": 5.668739048689066,
+      "shortcutLength": 3.5490648629166373,
+      "finalLength": 3.5490648629166373,
+      "reductionPercent": 37.392340123022905,
+      "smoothingAccepted": false,
+      "finalPoints": 61,
+      "message": "平滑路径碰撞，已安全回退到捷径路径：第 64 段附近发生碰撞"
+    }
+  ]
+}

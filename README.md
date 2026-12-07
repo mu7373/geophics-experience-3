@@ -1,6 +1,7 @@
-# 实验三 · 规划层（成员 2）
+# 实验三 · 规划、后处理与应用可视化（成员 2 + 成员 3）
 
-本目录是《实验三 机械臂仿真（三）——智能网关、路径规划与避障》里**成员 2：路径规划**这一块的实现。
+本目录包含《实验三 机械臂仿真（三）——智能网关、路径规划与避障》的**成员 2：路径规划**与
+**成员 3：路径后处理、应用轨迹和可视化**实现。
 
 负责的文件（全部是纯数学 / 纯逻辑，不 import three、不碰 DOM，可以直接在 node 里跑单元检查）：
 
@@ -14,6 +15,12 @@
 | `js/planner.js` | 门面 `plannerApi.plan / validatePath`，演示场景，路径 → 动作序列 |
 | `tools/selfcheck.mjs` | 单模块自检（场景是否成立、三种算法能否跑通、退化输入是否有可读报错） |
 | `tools/compare.mjs` | 性能对比：三种算法各 30 次，产出 `report/planner-comparison.json` |
+| `js/path-postprocess.js` | 捷径裁剪、三次 B 样条、密集重采样、复碰撞验证与安全回退 |
+| `js/orbit.js` | 360° 环绕位姿、Look-At 姿态、逐点 IK / 限位 / 碰撞预检 |
+| `js/grasp-planner.js` | pre-grasp / grasp / lift 三段抓取位姿与动作序列 |
+| `js/visualization.js` | Three.js 机械臂、路径/采样点、障碍安全边界、碰撞点和执行进度 |
+| `tools/member3-selfcheck.mjs` | 成员 3 纯模块与真实规划场景自检 |
+| `tools/postprocess-compare.mjs` | 30 次平滑前后长度、复检通过率数据 |
 
 `js/contracts.js` 里的 `plannerApi` 已经指向本模块（网关与驱动仍是桩，等成员 1 / 实验二驱动接）。
 
@@ -22,11 +29,14 @@
 ```bash
 node server.mjs                 # 页面：http://127.0.0.1:8124/
 node tools/selfcheck.mjs        # 自检（不需要浏览器）
+node tools/member3-selfcheck.mjs # 成员 3 自检（不需要浏览器）
 node tools/compare.mjs 6000     # 30 次对比，参数是每次迭代上限
+node tools/postprocess-compare.mjs 30 # 写入 report/postprocess-comparison.json
 ```
 
-页面里「只规划不执行」按钮会调用 `plannerApi.plan(task, { algorithm, seed, maxIterations })`，
-算法下拉框就是 `astar / rrt / rrtStar`。
+页面支持规划、后处理复检、执行预览、360° 环绕预检和三段式抓取预检；算法下拉框是
+`astar / rrt / rrtStar`。后处理路径若平滑复检失败会回退到已验证的捷径路径；捷径也失败时再回退到原路径，
+任何未通过最终复碰撞验证的轨迹都不会进入执行预览。
 
 ## 演示场景
 

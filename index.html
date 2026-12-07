@@ -16,7 +16,7 @@
     </header>
     <main class="layout">
       <section class="viewport" aria-label="机械臂规划仿真场景">
-        <div id="scene-root" class="scene-placeholder">
+        <div id="scene-root" class="scene-root">
           <p>实验三场景将在这里加载</p>
           <small>复用实验二六轴机械臂模型；显示障碍物、搜索路径和执行轨迹。</small>
         </div>
@@ -41,11 +41,17 @@
           <select id="planner-select"><option value="rrtStar">RRT*</option><option value="rrt">RRT</option><option value="astar">A*（低维对比）</option></select>
           <label for="seed-input">随机种子</label><input id="seed-input" type="number" value="42" />
           <label for="iteration-input">最大迭代数</label><input id="iteration-input" type="number" value="3000" min="1" />
-          <div class="button-row"><button id="plan-only">仅规划</button><button id="clear-scene">清除路径</button></div>
+          <div class="button-row"><button id="plan-only">仅规划</button><button id="postprocess-path">后处理并复检</button></div>
+          <div class="button-row"><button id="execute-path">执行预览</button><button id="clear-scene">清除路径</button></div>
+        </section>
+        <section>
+          <h2>应用轨迹</h2>
+          <p class="section-note">环绕与抓取均逐点执行 IK、关节限位和碰撞预检。</p>
+          <div class="button-row"><button id="preview-orbit">360° 环绕</button><button id="preview-grasp">三段式抓取</button></div>
         </section>
         <section>
           <h2>规划指标</h2>
-          <dl class="metrics"><dt>规划耗时</dt><dd id="metric-time">—</dd><dt>路径长度</dt><dd id="metric-length">—</dd><dt>碰撞查询</dt><dd id="metric-collision">—</dd><dt>节点 / 采样</dt><dd id="metric-nodes">—</dd></dl>
+          <dl class="metrics"><dt>规划耗时</dt><dd id="metric-time">—</dd><dt>路径长度</dt><dd id="metric-length">—</dd><dt>碰撞查询</dt><dd id="metric-collision">—</dd><dt>节点 / 采样</dt><dd id="metric-nodes">—</dd><dt>后处理缩短</dt><dd id="metric-reduction">—</dd><dt>最终复检</dt><dd id="metric-validation">—</dd></dl>
         </section>
       </aside>
     </main>
